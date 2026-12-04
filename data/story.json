@@ -1,0 +1,510 @@
+{
+ "title": "Shadow Swap",
+ "tagline": "A city that taxes light. A thief who can trade places with her own shadow.",
+ "characters": {
+  "wren": {
+   "name": "Wren",
+   "role": "Thief",
+   "color": "#4fd1c5"
+  },
+  "umbra": {
+   "name": "Umbra",
+   "role": "Wren's shadow",
+   "color": "#9b82ee"
+  },
+  "pip": {
+   "name": "Pip",
+   "role": "Lamp-boy of the Ember Quarter",
+   "color": "#f2c14e"
+  },
+  "corvane": {
+   "name": "Magistrate Corvane",
+   "role": "Keeper of the Dawn Gems",
+   "color": "#ec4a4a"
+  }
+ },
+ "intro": [
+  {
+   "text": "Halden is a city that taxes everything. Even light."
+  },
+  {
+   "text": "Magistrate Corvane keeps the six Dawn Gems that power every street lamp, and he sells their glow by the hour. The Ember Quarter stopped paying nine nights ago. Now it sits in the dark."
+  },
+  {
+   "text": "Three winters ago, a thief named Wren stole a lantern that wasn't hers. Her shadow stepped out of its flame, and never stepped back."
+  },
+  {
+   "who": "wren",
+   "text": "Umbra. Status."
+  },
+  {
+   "who": "umbra",
+   "text": "Lamps on, guards bored, you nervous. Same as always."
+  },
+  {
+   "who": "pip",
+   "text": "Wren? It's Pip. Mum's last candle just went out. The whole street's dark."
+  },
+  {
+   "who": "wren",
+   "text": "We'll have the lights back by morning, Pip. I promise."
+  },
+  {
+   "who": "umbra",
+   "text": "Careful with promises. I'm the one who has to keep up with you."
+  },
+  {
+   "text": "Six gems. Six streets. One thief who can swap places with her own shadow."
+  }
+ ],
+ "levels": [
+  {
+   "title": "The Mansion",
+   "place": "Corvane Estate · Ground floor",
+   "briefing": [
+    {
+     "who": "pip",
+     "text": "The first gem is in the east wing. Guards walk their routes, and lamps light the floors."
+    },
+    {
+     "who": "umbra",
+     "text": "Here's the trick. Stand in lamplight and I stretch away from the lamp. Press X and we trade places. Up to three tiles."
+    },
+    {
+     "who": "umbra",
+     "text": "Guards only spot you in light, in front of them, or up close. Stay in the dark and they're just men carrying lanterns."
+    },
+    {
+     "who": "umbra",
+     "text": "See those crates blocking the doorway? Hold Shift and press a direction and I'll vault you over. Two tiles, then three turns' rest."
+    },
+    {
+     "who": "wren",
+     "text": "In and out. Let's go."
+    }
+   ],
+   "debrief": [
+    {
+     "text": "The Dawn Gem is warm in Wren's palm, like a small, stubborn sun."
+    },
+    {
+     "who": "pip",
+     "text": "Wren! Mulberry Street just lit up! You did it!"
+    },
+    {
+     "who": "umbra",
+     "text": "One down. Five to go. Don't get cocky."
+    }
+   ],
+   "page": [
+    {
+     "text": "SHADOW TITHE, entry 1. Ember Quarter, a household of nine. Light unpaid since spring. Shadows collected: 2."
+    },
+    {
+     "text": "A note in the margin: 'Quiet. Efficient. Continue.'"
+    }
+   ]
+  },
+  {
+   "title": "The Gallery",
+   "place": "Corvane Estate · The Portrait Gallery",
+   "briefing": [
+    {
+     "who": "pip",
+     "text": "He moved gem two into the portrait gallery. Barred windows everywhere."
+    },
+    {
+     "who": "umbra",
+     "text": "Bars stop you, not me. I can swap through them."
+    },
+    {
+     "who": "umbra",
+     "text": "Press B for a smoke bomb. Nothing sees you inside the cloud for five turns. You've got two."
+    },
+    {
+     "who": "wren",
+     "text": "Why does every painting look like it's judging me?"
+    },
+    {
+     "who": "umbra",
+     "text": "Because it's Corvane. He's in all of them."
+    }
+   ],
+   "debrief": [
+    {
+     "text": "Behind the last portrait, a folded ledger page. It reads: SHADOW TITHE. Received this month: 41."
+    },
+    {
+     "who": "wren",
+     "text": "Forty-one what?"
+    },
+    {
+     "who": "umbra",
+     "text": "...That handwriting. I've seen it before. I think."
+    }
+   ],
+   "page": [
+    {
+     "text": "Entry 14. A shadow cut from a lamplighter's boy. It cried for a week, then went quiet. The jar holds it well."
+    }
+   ]
+  },
+  {
+   "title": "The Vault Run",
+   "place": "Corvane Estate · The Strongroom corridor",
+   "briefing": [
+    {
+     "who": "pip",
+     "text": "Gem three is in the strongroom. Corvane doubled the guard after the gallery."
+    },
+    {
+     "who": "umbra",
+     "text": "Pebbles, Wren. Throw one with C and every guard turns to look. Use it."
+    },
+    {
+     "who": "umbra",
+     "text": "And press V to throw a decoy: a fake Wren that guards can't resist. Watch the chasm in the corridor. Leap it."
+    },
+    {
+     "who": "wren",
+     "text": "You just like watching them jump."
+    },
+    {
+     "who": "umbra",
+     "text": "I'm a shadow. We have so few hobbies."
+    }
+   ],
+   "debrief": [
+    {
+     "who": "umbra",
+     "text": "Wren... when I was in that lantern, before you, I remember being cut away from someone. Like scissors through paper."
+    },
+    {
+     "who": "wren",
+     "text": "From me?"
+    },
+    {
+     "who": "umbra",
+     "text": "No. Before you. And I don't think I was the only one."
+    }
+   ],
+   "page": [
+    {
+     "text": "Entry 22. The Watchers need feeding. The shadows I use keep fading. Request: younger ones last longer."
+    }
+   ]
+  },
+  {
+   "title": "The Locked Wing",
+   "place": "Corvane Estate · The Private Wing",
+   "briefing": [
+    {
+     "who": "pip",
+     "text": "Gem four is behind a locked door. The key has to be somewhere in the wing."
+    },
+    {
+     "who": "umbra",
+     "text": "Find the key first, then the door opens. A lock is just a patient wall."
+    },
+    {
+     "who": "wren",
+     "text": "Poetry from a shadow."
+    }
+   ],
+   "debrief": [
+    {
+     "text": "On Corvane's desk lies a leather book. Every page holds a name, and beside each name, the drawing of a shadow."
+    },
+    {
+     "who": "wren",
+     "text": "He's collecting them?"
+    },
+    {
+     "who": "umbra",
+     "text": "The Shadow Tithe. He cuts them loose from the people who can't pay the light tax."
+    },
+    {
+     "who": "umbra",
+     "text": "Wren... I was somebody's shadow once. That's where I come from."
+    }
+   ],
+   "page": [
+    {
+     "text": "Entry 31. One shadow escaped the jars tonight. It left a lantern behind, still burning. Could not be recovered."
+    },
+    {
+     "who": "wren",
+     "text": "A lantern..."
+    }
+   ]
+  },
+  {
+   "title": "Sentry Hall",
+   "place": "Corvane Estate · The Sentry Hall",
+   "briefing": [
+    {
+     "who": "pip",
+     "text": "Cameras ahead, Wren. Corvane calls them Watchers. Nobody knows what powers them."
+    },
+    {
+     "who": "umbra",
+     "text": "I do. Listen... They're frightened, Wren. Those aren't machines. They're shadows, bound into the posts."
+    },
+    {
+     "who": "wren",
+     "text": "Then we do this carefully. They shouldn't be punished for what he did."
+    },
+    {
+     "who": "umbra",
+     "text": "Stay out of their cones. In the dark, they can't see you past two tiles."
+    }
+   ],
+   "barks": {
+    "first_alarm": {
+     "who": "umbra",
+     "text": "The Watcher screamed. I'm so sorry, I'm so sorry."
+    }
+   },
+   "debrief": [
+    {
+     "who": "umbra",
+     "text": "The posts are cracking. I can feel them breathing again."
+    },
+    {
+     "text": "Somewhere behind the walls, a clock begins to strike midnight."
+    }
+   ],
+   "page": [
+    {
+     "text": "Entry 38. The Watcher posts are failing. The bound shadows weep at night. Replace with new stock."
+    }
+   ]
+  },
+  {
+   "title": "The Shadow Archive",
+   "place": "Corvane Estate · The Archive",
+   "briefing": [
+    {
+     "who": "pip",
+     "text": "Wren, this is where he keeps the tithe records. And there's something loose in there. A hound."
+    },
+    {
+     "who": "umbra",
+     "text": "Hounds don't care about the dark. They smell you, and they run twice as fast as you can walk."
+    },
+    {
+     "who": "umbra",
+     "text": "But they can't cross a chasm. See the island in the middle? There's a floor switch on it. Step on it and the gate to the gem opens."
+    },
+    {
+     "who": "wren",
+     "text": "So I leap onto the island, and leap off again."
+    },
+    {
+     "who": "umbra",
+     "text": "Smoke hides your scent too. Don't let it corner you."
+    }
+   ],
+   "page": [
+    {
+     "text": "Entry 41. The gems do not make light. They only hold it. The light was always theirs: the people's, and their shadows'."
+    }
+   ],
+   "debrief": [
+    {
+     "text": "The gate grinds open. Behind it, row upon row of glass jars, each holding a thin, flickering shadow."
+    },
+    {
+     "who": "umbra",
+     "text": "They're alive, Wren. All of them."
+    },
+    {
+     "who": "wren",
+     "text": "Then we finish this."
+    }
+   ]
+  },
+  {
+   "title": "Midnight Manor",
+   "place": "Corvane Estate · The Midnight Manor",
+   "briefing": [
+    {
+     "who": "corvane",
+     "text": "Thief. You have robbed me five times, and still you walk my halls as if you own them."
+    },
+    {
+     "who": "umbra",
+     "text": "Another hound, Wren. Smoke, decoys, chasms. Everything we've learned."
+    },
+    {
+     "who": "wren",
+     "text": "Your halls are full of other people's light, Corvane."
+    },
+    {
+     "who": "corvane",
+     "text": "Light is a commodity, girl. And so, I discovered, are shadows."
+    },
+    {
+     "who": "umbra",
+     "text": "Wren. The last gem. And every shadow he has ever taken is somewhere in this house."
+    },
+    {
+     "who": "wren",
+     "text": "Then we take the gem. And we let them out."
+    }
+   ],
+   "barks": {
+    "first_chase": {
+     "who": "corvane",
+     "text": "There she is. Bring me the thief."
+    }
+   },
+   "debrief": [
+    {
+     "text": "The last Dawn Gem cracks open in Wren's hands. Light pours out over the rooftops and down every street of the Ember Quarter."
+    },
+    {
+     "text": "In the walls, the Watcher posts split apart. Shadows spill out, thin and grateful, and drift off into the morning."
+    },
+    {
+     "who": "corvane",
+     "text": "No... no. My light..."
+    }
+   ],
+   "page": [
+    {
+     "text": "Entry 1, rewritten. My first cut was a child of the Ember Quarter. Her name was Wren. I never learned where the shadow went."
+    }
+   ]
+  }
+ ],
+ "ending": [
+  {
+   "who": "pip",
+   "text": "Wren! Every lamp in the Quarter is burning! Mum is crying and laughing at the same time!"
+  },
+  {
+   "who": "wren",
+   "text": "Told you. By morning."
+  },
+  {
+   "who": "umbra",
+   "text": "You know, you could have let me go with the others. I could have gone anywhere."
+  },
+  {
+   "who": "wren",
+   "text": "Is that what you want?"
+  },
+  {
+   "who": "umbra",
+   "text": "Three tiles of rope, Wren. I've gotten used to it."
+  },
+  {
+   "text": "The lamps of Halden burned free from that night on. And when the moon was high, people swore they saw two thieves on the rooftops, one of them walking a little too far behind the light."
+  }
+ ],
+ "barks": {
+  "first_swap": {
+   "who": "umbra",
+   "text": "Three tiles of shadow-rope, as advertised."
+  },
+  "first_chase": {
+   "who": "umbra",
+   "text": "Guard's on you! Break line of sight and get into the dark!"
+  },
+  "first_alarm": {
+   "who": "umbra",
+   "text": "That camera just screamed. Every guard is coming."
+  },
+  "first_key": {
+   "who": "umbra",
+   "text": "A key. Every lock in this house has a price."
+  },
+  "first_door": {
+   "who": "umbra",
+   "text": "Door's open. Don't dawdle."
+  },
+  "first_pebble": {
+   "who": "umbra",
+   "text": "Classic. Throw something, be somewhere else."
+  },
+  "gem": {
+   "who": "wren",
+   "text": "Got it. Now let's get out of here."
+  },
+  "first_leap": {
+   "who": "umbra",
+   "text": "Nice landing. Leaping makes a little noise, so mind the guards."
+  },
+  "first_smoke": {
+   "who": "umbra",
+   "text": "Smoke's up. Nothing sees us in there, and a hound can't smell us."
+  },
+  "first_decoy": {
+   "who": "umbra",
+   "text": "A fake Wren. Handsome. The guards will fight over her."
+  },
+  "first_plate": {
+   "who": "umbra",
+   "text": "Click. Somewhere, a gate just opened."
+  },
+  "first_hound": {
+   "who": "umbra",
+   "text": "Hound! It smells you in the dark! Break line of sight, smoke up, or put a chasm between you."
+  },
+  "first_hint": {
+   "who": "umbra",
+   "text": "Follow the glow. I can only point three times a level."
+  },
+  "first_pickup": {
+   "who": "wren",
+   "text": "Always handy. Thank you, whoever left that."
+  }
+ },
+ "caught": [
+  {
+   "who": "umbra",
+   "text": "Closer that time. Go again."
+  },
+  {
+   "who": "umbra",
+   "text": "Hiding in the dark is free, you know."
+  },
+  {
+   "who": "wren",
+   "text": "Okay. New plan."
+  },
+  {
+   "who": "pip",
+   "text": "Don't give up, Wren! The whole street's counting on you!"
+  },
+  {
+   "who": "umbra",
+   "text": "Watch their lanterns. Where they look is where they see."
+  }
+ ],
+ "secretEnding": [
+  {
+   "text": "Seven torn pages, laid side by side, tell one story."
+  },
+  {
+   "who": "wren",
+   "text": "The first cut. It was me. He took my shadow when I was seven."
+  },
+  {
+   "who": "umbra",
+   "text": "I know. I've known since the lantern. I didn't know how to tell you."
+  },
+  {
+   "who": "wren",
+   "text": "Why did you stay?"
+  },
+  {
+   "who": "umbra",
+   "text": "You came back for me. Three winters of stealing lanterns. You were never after the gold, Wren. You were looking for me."
+  },
+  {
+   "text": "Wren holds out her hand. Her shadow, for the first time, takes it."
+  }
+ ]
+}

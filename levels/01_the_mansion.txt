@@ -1,0 +1,32 @@
+// Shadow Swap level file. Edit it, save, then restart the game program.
+// The map is exactly 10 rows of 40 characters. Header lines go above it:
+//   name:  par:  smoke: 2  decoy: 1   (gadgets you start with)   theme: mansion
+// Themes: mansion, gallery, vault, library, sentry, archive, manor. par: is optional.
+// Files load in alphabetical order, so 01_..., 02_..., 03_... sets the level order.
+//
+//   #  wall          .  floor            =  window bars (your shadow can pass, you can't)
+//   *  lamp          @  where you start  $  the gem        E  the exit
+//   K  key           D  locked door      T  camera post
+//   G  guard that patrols left and right
+//   V  guard that patrols up and down
+//   Z  hound: fast, smells you in the dark within 5 tiles, can't cross chasms
+//   B  crate: blocks the way, but you can leap over it
+//   ~  chasm: nobody can walk across, but you can leap over it
+//   ^  floor switch (stepping on it opens every gate H)    H  gate
+//   L  torn ledger page (story collectible)
+//   s  smoke bomb pickup    y  decoy pickup    p  bag of pebbles (+2)
+name: The Mansion
+par: 90
+smoke: 1
+decoy: 1
+theme: mansion
+########################################
+#@.....#...........#.......L.#.........#
+#..*...=.....*.....=.........#....*....#
+#......#...........#.....*...=.........#
+#......#...........#..V......#.........#
+#......#...........#.........#....G....#
+#......#........s..#......$..#.........#
+#..p...#.....G.....#.........#.........#
+#..................B.................E.#
+########################################

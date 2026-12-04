@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shadow Swap</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body><main class="wrap">
+<header>
+<div class="logo">Shadow <span>Swap</span></div>
+<button id="hb">How to play</button><button id="lb">Levels</button><button id="sb">Sound: on</button><button id="stb">Story: on</button><button id="dfb">Difficulty: Normal</button><div class="chip">Level <b id="lv">1</b></div><div class="chip">Turn <b id="t">0</b></div><div class="chip">Pebbles <b id="pb">3</b></div><div class="chip">Key <b id="ky">-</b></div><div class="chip">Par <b id="pr">0</b></div>
+<div class="chip">Gem <b id="tr">not yet</b></div>
+<div class="chip">Swap <div class="meter"><i id="mt"></i></div></div>
+<div class="chip">Leap <b id="lp">ready</b></div><div class="chip">Smoke <b id="sm">0</b></div><div class="chip">Decoy <b id="dc">0</b></div><div class="chip">Pages <b id="pg">0/0</b></div><div class="chip">Hints <b id="ht">3</b></div>
+</header>
+<div class="stage"><canvas id="c" width="1120" height="560"></canvas><div class="ov" id="ov"></div><div class="bark" id="bark" hidden></div></div>
+<div id="msg"></div>
+<div class="pad">
+<div class="padrow"><button data-k="a">Left <kbd>A ←</kbd></button><button data-k="w">Up <kbd>W ↑</kbd></button><button data-k="s">Down <kbd>S ↓</kbd></button><button data-k="d">Right <kbd>D →</kbd></button><button data-k="z">Wait <kbd>Z</kbd></button></div>
+<div class="padrow"><button data-k="A">Leap ← <kbd>Shift+A</kbd></button><button data-k="W">Leap ↑ <kbd>Shift+W</kbd></button><button data-k="S">Leap ↓ <kbd>Shift+S</kbd></button><button data-k="D">Leap → <kbd>Shift+D</kbd></button></div>
+<div class="padrow"><button data-k="x">Swap <kbd>X</kbd></button><button data-k="f">Lamp <kbd>F</kbd></button><button data-k="c">Pebble <kbd>C</kbd></button><button data-k="b">Smoke <kbd>B</kbd></button><button data-k="v">Decoy <kbd>V</kbd></button><button data-k="h">Hint <kbd>H</kbd></button></div>
+<div class="padrow"><button data-k="u">Undo <kbd>U</kbd></button><button data-k="r">Restart <kbd>R</kbd></button><button data-k="l">Levels <kbd>L</kbd></button><button data-k="g">Difficulty <kbd>G</kbd></button><button data-k="?">Help <kbd>?</kbd></button></div>
+</div>
+<p class="keys"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd>, arrows or numpad move <kbd>Shift</kbd>+move leap <kbd>X</kbd> swap with shadow <kbd>F</kbd> toggle lamp <kbd>C</kbd> throw pebble <kbd>B</kbd> smoke bomb <kbd>V</kbd> decoy <kbd>H</kbd> hint <kbd>Z</kbd>/<kbd>Space</kbd> wait <kbd>U</kbd>/<kbd>Backspace</kbd> undo <kbd>R</kbd> restart <kbd>L</kbd> levels <kbd>M</kbd> sound <kbd>G</kbd> difficulty <kbd>?</kbd> help <kbd>Esc</kbd> pause</p>
+</main>
+<script src="js/story.js"></script>
+<script src="js/game.js"></script></body></html>
